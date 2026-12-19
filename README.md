@@ -1,5 +1,7 @@
 # Laya-JA
 
+日本語 · [English](README.en.md)
+
 判断モデル [Laya Multilingual](https://huggingface.co/convaiinnovations/laya-multilingual)（322M）の日本語性能を引き上げるプロジェクトです。日本語の文章を読み、選択肢、二値確率、0〜5の評点を返します。Convai Innovations とは独立したコミュニティプロジェクトです。
 
 ## 現在の成績
